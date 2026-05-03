@@ -3,6 +3,29 @@
 ![Zero Trust](https://img.shields.io/badge/Architecture-Zero_Trust-green?style=flat-square)
 ![Threat Detection](https://img.shields.io/badge/Specialty-Threat_Detection-red?style=flat-square)
 
+<!-- Cloud -->
+![AWS](https://img.shields.io/badge/Cloud-AWS-orange?logo=amazonaws&style=flat-square)
+![Azure](https://img.shields.io/badge/Cloud-Azure-blue?logo=microsoftazure&style=flat-square)
+![GCP](https://img.shields.io/badge/Cloud-GCP-yellow?logo=googlecloud&style=flat-square)
+
+<!-- SIEM/SOAR -->
+![Splunk](https://img.shields.io/badge/SIEM-Splunk-black?logo=splunk&style=flat-square)
+![Sentinel](https://img.shields.io/badge/SIEM-Azure_Sentinel-blue?logo=microsoft&style=flat-square)
+![XSOAR](https://img.shields.io/badge/SOAR-XSOAR-red?style=flat-square)
+
+<!-- Security -->
+![Zero Trust](https://img.shields.io/badge/Security-Zero_Trust-green?style=flat-square)
+![IAM](https://img.shields.io/badge/Security-IAM-purple?style=flat-square)
+![PAM](https://img.shields.io/badge/Security-PAM-darkred?style=flat-square)
+![CNAPP](https://img.shields.io/badge/Cloud_CNAPP-Wiz/Prisma-blueviolet?style=flat-square)
+
+<!-- Languages -->
+![Python](https://img.shields.io/badge/Code-Python-yellow?logo=python&style=flat-square)
+![KQL](https://img.shields.io/badge/Query-KQL-blue?style=flat-square)
+![YARA](https://img.shields.io/badge/Detection-YARA-lightgrey?style=flat-square)
+![Sigma](https://img.shields.io/badge/Detection-Sigma-black?style=flat-square)
+
+
 Welcome to the cybersecurity-architecture-frameworks wiki!
 # Cybersecurity Architecture & Cloud Security Wiki  
 By **Shakil Md. Rezwanul Bari**

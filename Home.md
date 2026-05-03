@@ -26,6 +26,10 @@
 ![Sigma](https://img.shields.io/badge/Detection-Sigma-black?style=flat-square)
 
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrezwanulbari&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mrezwanulbari&layout=compact&theme=tokyonight)
+
+
 Welcome to the cybersecurity-architecture-frameworks wiki!
 # Cybersecurity Architecture & Cloud Security Wiki  
 By **Shakil Md. Rezwanul Bari**

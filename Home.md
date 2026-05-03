@@ -1,12 +1,12 @@
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrezwanulbari&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mrezwanulbari&layout=compact&theme=tokyonight)
-
+# Hi, I'm Shakil 👋  
+### Cybersecurity Architect | Cloud Security | Zero Trust | Threat Detection Engineering
 
 ![Cybersecurity Architect](https://img.shields.io/badge/Role-Cybersecurity_Architect-blue?style=flat-square)
 ![Cloud Security](https://img.shields.io/badge/Focus-Cloud_Security-orange?style=flat-square)
 ![Zero Trust](https://img.shields.io/badge/Architecture-Zero_Trust-green?style=flat-square)
 ![Threat Detection](https://img.shields.io/badge/Specialty-Threat_Detection-red?style=flat-square)
 
+## 🛠️ Skills & Tools
 <!-- Cloud -->
 ![AWS](https://img.shields.io/badge/Cloud-AWS-orange?logo=amazonaws&style=flat-square)
 ![Azure](https://img.shields.io/badge/Cloud-Azure-blue?logo=microsoftazure&style=flat-square)
@@ -28,6 +28,16 @@
 ![KQL](https://img.shields.io/badge/Query-KQL-blue?style=flat-square)
 ![YARA](https://img.shields.io/badge/Detection-YARA-lightgrey?style=flat-square)
 ![Sigma](https://img.shields.io/badge/Detection-Sigma-black?style=flat-square)
+
+
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrezwanulbari&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mrezwanulbari&layout=compact&theme=tokyonight)
+
+
+## 👁️ Visitors
+![Visitors](https://komarev.com/ghpvc/?username=mrezwanulbari&color=blue&style=flat-square)
+
 
 
 Welcome to the cybersecurity-architecture-frameworks wiki!

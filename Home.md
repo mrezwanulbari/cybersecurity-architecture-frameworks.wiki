@@ -1,3 +1,7 @@
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrezwanulbari&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mrezwanulbari&layout=compact&theme=tokyonight)
+
+
 ![Cybersecurity Architect](https://img.shields.io/badge/Role-Cybersecurity_Architect-blue?style=flat-square)
 ![Cloud Security](https://img.shields.io/badge/Focus-Cloud_Security-orange?style=flat-square)
 ![Zero Trust](https://img.shields.io/badge/Architecture-Zero_Trust-green?style=flat-square)
@@ -24,10 +28,6 @@
 ![KQL](https://img.shields.io/badge/Query-KQL-blue?style=flat-square)
 ![YARA](https://img.shields.io/badge/Detection-YARA-lightgrey?style=flat-square)
 ![Sigma](https://img.shields.io/badge/Detection-Sigma-black?style=flat-square)
-
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrezwanulbari&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mrezwanulbari&layout=compact&theme=tokyonight)
 
 
 Welcome to the cybersecurity-architecture-frameworks wiki!

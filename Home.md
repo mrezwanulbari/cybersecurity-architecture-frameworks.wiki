@@ -39,8 +39,6 @@
 ![Visitors](https://komarev.com/ghpvc/?username=mrezwanulbari&color=blue&style=flat-square)
 
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=mrezwanulbari&theme=onedark&margin-w=10)
-
 
 Welcome to the cybersecurity-architecture-frameworks wiki!
 # Cybersecurity Architecture & Cloud Security Wiki  

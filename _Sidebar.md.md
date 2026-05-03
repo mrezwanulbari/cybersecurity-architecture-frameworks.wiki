@@ -3,8 +3,7 @@
 - [[Home]]
 - [[Signature Projects]]
 - [[Cloud Security Playbooks]]
-- [[Threat Hunting Library (https://github.com/mrezwanulbari/threat-hunting
-)]]
+- [[Threat Hunting Library]]
 - [[Automation & SOAR Playbooks]]
 - [[Compliance & Governance]]
 - [[Architecture Blueprints]]

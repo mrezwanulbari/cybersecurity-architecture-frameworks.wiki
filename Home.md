@@ -14,4 +14,9 @@ I am a Cybersecurity Architect with 17+ years of experience securing financial i
 - Financial regulatory compliance (NYCRR 500, PCI-DSS, ISO 27001)
 
 Use the navigation on the right to explore each section.
-[Home](../Home) | [Projects](../Signature-Projects) | [Cloud Security](../Cloud-Security-Playbooks) | [Threat Hunting](../Threat-Hunting-Library)
+[Home](../Home) | [Projects](../Signature-Projects) | [Cloud Security](../Cloud-Security-Playbooks) | [Threat Hunting](../Threat-Hunting-Library)![Cybersecurity Architect](https://img.shields.io/badge/Role-Cybersecurity_Architect-blue?style=flat-square)
+![Cloud Security](https://img.shields.io/badge/Focus-Cloud_Security-orange?style=flat-square)
+![Zero Trust](https://img.shields.io/badge/Architecture-Zero_Trust-green?style=flat-square)
+![Threat Detection](https://img.shields.io/badge/Specialty-Threat_Detection-red?style=flat-square)
+
+

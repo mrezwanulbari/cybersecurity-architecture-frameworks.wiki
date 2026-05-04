@@ -30,11 +30,6 @@
 ![Sigma](https://img.shields.io/badge/Detection-Sigma-black?style=flat-square)
 
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrezwanulbari&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mrezwanulbari&layout=compact&theme=tokyonight)
-
-
 ## 👁️ Visitors
 ![Visitors](https://komarev.com/ghpvc/?username=mrezwanulbari&color=blue&style=flat-square)
 
